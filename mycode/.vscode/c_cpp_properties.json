@@ -1,0 +1,25 @@
+{
+    "configurations": [
+        {
+            "name": "CCS-MSPM0",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/ti/mspm0_sdk_2_08_00_04/source",
+                "C:/ti/mspm0_sdk_2_08_00_04/source/ti/devices",
+                "C:/ti/mspm0_sdk_2_08_00_04/source/ti/devices/msp",
+                "C:/ti/mspm0_sdk_2_08_00_04/source/ti/driverlib",
+                "C:/ti/ti_cgt_arm_llvm_4.0.4.LTS/include",
+                "C:/ti/ti_cgt_arm_llvm_4.0.4.LTS/include/c",
+                "C:/ti/ti_cgt_arm_llvm_4.0.4.LTS/include/c/armv6m-ti-none-eabi",
+                "C:/ti/sysconfig_1.25.0"
+            ],
+            "defines": [
+                "__MSPM0__"
+            ],
+            "compilerPath": "C:/ti/ti_cgt_arm_llvm_4.0.4.LTS/bin/tiarmclang.exe",
+            "cStandard": "c17",
+            "intelliSenseMode": "clang-x64"
+        }
+    ],
+    "version": 4
+}
